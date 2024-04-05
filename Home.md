@@ -1,0 +1,1 @@
+Wiki de la versión para dispositivos móviles de la aplicación Vinilos.
