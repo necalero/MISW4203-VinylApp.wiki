@@ -14,33 +14,33 @@
 
 ## Metodología de Trabajo
 
-### Reuniones Semanales:
+#### Reuniones Semanales:
 
 - **Día y hora:** lunes de 8:00 p.m. a 9:00 p.m.
 - **Medio:** Reuniones virtuales a través de Microsoft Teams.
 - **Objetivo:** Revisar el progreso del proyecto, discutir cualquier desafío o problema que haya surgido, asignar tareas para la siguiente semana y establecer plazos.
 
-### Gestión de Tareas:
+#### Gestión de Tareas:
 
 - Utilizaremos una herramienta de gestión de proyectos como Github Projects para organizar y hacer un seguimiento de las tareas.
 - Cada miembro del equipo será responsable de actualizar el estado de sus tareas asignadas en la herramienta.
 - Se establecerán plazos claros para cada tarea y se respetarán los acuerdos establecidos en el punto 1 (Compromiso y responsabilidad).
 
-### Colaboración:
+#### Colaboración:
 
 - Utilizaremos un directorio compartido en Microsoft Teams para trabajar de manera colaborativa en los entregables del proyecto.
 
-### Resolución de Conflictos:
+#### Resolución de Conflictos:
 
 - En caso de surgir algún conflicto o desacuerdo dentro del equipo, se abordará de manera respetuosa y constructiva durante las reuniones semanales.
 - Si el conflicto no se puede resolver dentro del equipo, se buscará la mediación de un tercero imparcial, como el profesor o un mentor asignado.
 
-### Revisión y Ajustes:
+#### Revisión y Ajustes:
 
 - Al final de cada iteración o entrega parcial del proyecto, realizaremos una retrospectiva para evaluar el funcionamiento del equipo y la metodología de trabajo.
 - Si es necesario, se harán ajustes a la metodología para mejorar la eficiencia y el desempeño del equipo.
 
-###  Medios de comunicación:
+####  Medios de comunicación:
 
 - Utilizaremos WhatsApp como nuestra principal herramienta de comunicación, y la herramienta Zoom para las reuniones.
 
