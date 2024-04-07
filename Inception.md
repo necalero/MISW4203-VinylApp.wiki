@@ -1,1 +1,1 @@
-> Sección libre para contenido de iteración.
+El [backlog de la aplicación](https://github.com/users/necalero/projects/1/views/1) se encuentra ubicado en la sección de proyectos, en el Tablero VinylApp, en la columna backlog.
