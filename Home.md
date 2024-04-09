@@ -13,3 +13,6 @@ Puedes encontrar el backlog del proyecto haciendo [click aquí](https://github.c
 ### Reunión Semana 1
 Para ver la reunión de la semana 1 haz [click aquí](https://youtu.be/PNuij5faN2M)
 
+### Reunión Semana 2
+Para ver la reunión de la semana 1 haz [click aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/ds_foreroa_uniandes_edu_co/EYGKAu9bPi9LlsXJhL9AUMEBF3DK5FED-UaPfTmhxCqWsw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=B3WHcy)
+
