@@ -13,6 +13,8 @@
 ### Diagrama de paquetes
 ![diagrama drawio](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/c86142ff-b110-4537-b506-680767a70a60)
 
+![paquetes](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/6c20fc6a-11f0-4c8a-90f6-9cb0b1518a36)
+
 
 ## Estrategia de Pruebas
 Puede acceder al documento de la estrategia de pruebas en [este enlace](https://uniandes-my.sharepoint.com/:w:/g/personal/ne_calero_uniandes_edu_co/ESDuKFGrZxhMuCmuLGrS2vsBMoOtrgc2PFoDIV5hfwzBLg?e=VIuJnd).
