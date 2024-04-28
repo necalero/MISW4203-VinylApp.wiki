@@ -21,4 +21,6 @@ Puede acceder al documento de la estrategia de pruebas en [este enlace](https://
 
 ### Resultado pruebas E2E
 
+Las pruebas E2E de listado de artistas como de Detalle de Listado de artistas fueron exitosas como se ve a continuación:
+
 ![Captura de pantalla 2024-04-28 a la(s) 12 52 41](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/37e4e36e-9ec7-4f82-a94c-14c796414bfa)
