@@ -43,4 +43,5 @@ En las pruebas unitarias realizadas en VinylApiTest2, se pueden observar varias 
 
 4. Verificación de la respuesta HTTP: Se verifica que la respuesta de la API tenga un código de estado HTTP 200, lo que indica que la solicitud se procesó correctamente. Esto garantiza que la API esté disponible y pueda manejar las solicitudes entrantes de manera adecuada.
 
+<img width="1243" alt="image" src="https://github.com/necalero/MISW4203-VinylApp/assets/94814368/f56116a4-9968-48e1-a618-28e1b719e5c0">
 
