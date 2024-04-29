@@ -31,4 +31,16 @@ Las pruebas E2E de listado de artistas como de Detalle de Listado de artistas fu
 ![Captura de pantalla 2024-04-28 a la(s) 12 52 41](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/37e4e36e-9ec7-4f82-a94c-14c796414bfa)
 
 
+### Pruebas unitarias
+
+En las pruebas unitarias realizadas en VinylApiTest2, se pueden observar varias conclusiones:
+
+1. Mocking Retrofit y el servidor web:  Se utiliza MockWebServer de OkHttp para simular un servidor web que proporciona respuestas falsas para las solicitudes HTTP realizadas por Retrofit. Esto permite probar el comportamiento de la API sin depender de un servidor real, lo que hace que las pruebas sean más predecibles y consistentes.
+
+2. Uso de coroutines: Se utiliza runBlocking para ejecutar las pruebas de forma síncrona mientras se espera una respuesta de la red. Esto permite que las pruebas sean más concisas y fáciles de entender, ya que se pueden escribir de manera secuencial, como si fueran código real.
+
+3. Asertaciones sobre los datos de los álbumes: Se verifican las propiedades de los álbumes obtenidos de la respuesta de la API, como el ID, el nombre, el género, el sello discográfico y la fecha de lanzamiento. Estas aserciones aseguran que los datos devueltos por la API sean los esperados y que no hayan sido modificados durante el proceso de solicitud y respuesta.
+
+4. Verificación de la respuesta HTTP: Se verifica que la respuesta de la API tenga un código de estado HTTP 200, lo que indica que la solicitud se procesó correctamente. Esto garantiza que la API esté disponible y pueda manejar las solicitudes entrantes de manera adecuada.
+
 
