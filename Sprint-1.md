@@ -17,7 +17,8 @@
 ![diagrama drawio](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/c86142ff-b110-4537-b506-680767a70a60)
 
 
-![Diagrama sin título](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/ac470a45-ca9c-4184-9ef2-ac9ac8d8a78b)
+
+![apcake2024 drawio](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/b8f3efd7-1d33-4cf1-bbc2-64cefbe17e1c)
 
 
 ## Estrategia de Pruebas
