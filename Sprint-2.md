@@ -1,4 +1,5 @@
 ### [Reunión Semana 5](https://youtu.be/YyTvcwGKZNg)
+### [Reunión Semana 6](https://youtu.be/d5KeVw2-kcs)
 
 # Micro-optimizaciones
 Luego de ejecutar la herramienta de inspección de código de Android Studio, se encuentran las siguientes oportunidades de optimización:
