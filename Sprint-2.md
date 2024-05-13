@@ -73,6 +73,40 @@ Luego se procede a cambiar los ViewModels, que es donde se hace la obtención de
 
 De esta forma se realiza una buena práctica aprovechando el uso de memoria para que sea más rápido el cargue de los diferentes ítems.
 
+# Buenas prácticas para evitar ANR's
+Se cambió el manejo de peticiones a servicios externos para hacerlo por medio de coroutines. 
+Para poder lograrlo se siguío el siguiente paso a paso:
+1. Cambiar la interface del API para recibir el valor con un suspend
+`    @GET("musicians")
+    suspend fun getMusicians(): List<Musician>
+`
+2. Crear un enum para manejar los cambios de estados de la UI dependiendo de la respuestas del API
+`    enum class LoadState {
+        Loading, Success, Error
+    }
+`
+3. Cambiar la forma de consumir el API para que maneje un consumo asíncrono
+`    fun getMusicians() {
+        viewModelScope.launch {
+            try {
+                _musiciansLoadState.value = LoadState.Loading
+                val musicians = RetrofitInstance.api.getMusicians()
+                _musiciansLiveData.value = musicians
+                _musiciansLoadState.value = LoadState.Success
+            } catch (e: IOException) {
+                _musiciansLoadState.value = LoadState.Error
+            } catch (e: HttpException) {
+                _musiciansLoadState.value = LoadState.Error
+            }
+        }
+    }
+`
+
+Al modificar la clase MusicianViewModel para utilizar funciones suspendidas de Retrofit y coroutines dentro de viewModelScope, se consiguen múltiples beneficios que mejoran tanto la arquitectura como la experiencia de usuario de la aplicación. Este cambio permite que las operaciones de red se ejecuten de manera asíncrona fuera del hilo principal, evitando bloqueos y ANRs, lo que resulta en una interfaz más fluida y responsiva. Al usar viewModelScope, se garantiza que todas las tareas asíncronas se cancelen automáticamente cuando el ViewModel se destruye, lo que ayuda a prevenir fugas de memoria. Además, el manejo de estados de carga y errores es más directo y seguro, permitiendo una gestión más clara y reactiva de la UI, y reduciendo el riesgo de inconsistencias en los datos. Este enfoque simplifica el código al eliminar la necesidad de manejar Call<T> directamente, y facilita la implementación de patrones de diseño robustos y mantenibles.
+
+
+
+
 ## Reflexión Estimación Sprint 1
 
 Durante el proceso de planificación del proyecto, realizamos una estimación para el sprint 1 en base a la información y los recursos disponibles en ese momento. Decidimos abordar dos historias de usuario en ese sprint, lo que nos permitió concentrarnos en desarrollar y perfeccionar un conjunto inicial de funcionalidades de nuestra aplicación.
