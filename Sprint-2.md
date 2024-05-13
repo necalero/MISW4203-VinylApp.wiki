@@ -27,6 +27,17 @@ En especifico:
 - Se remueve el menu no utilizado 'R.menu.menu_main'
 ![image](https://github.com/necalero/MISW4203-VinylApp/assets/53950535/9504d776-625d-4cf7-b78f-8fd0b5937d87)
 
+Tras haber realizado modificaciones dentro del codigo nuevamente se procede a inspeccionar el codigo con Lint y se obtienen los siguientes resultados:  
+
+![Captura de pantalla 2024-05-12 a la(s) 6 51 25 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/59cec07b-673f-45af-890b-c062fb97c48b)
+
+Dentro del package recursos se encontraban diferentes archivos dimens.xml que no estaban siendo utilizados dentro del codigo y que causaban que la construccion de la aplicación fuera más lenta. 
+* Los recursos fueron eliminados del paquete: 
+![Captura de pantalla 2024-05-12 a la(s) 6 51 31 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/0019168c-8b30-4b2d-a185-f96b98178ee7)
+
+
+
+
 > Para ver la lista completa de micro opitmizaciones, consulte la rama 'micro-opts'
 
 # Buenas prácticas para consumo de memoria
