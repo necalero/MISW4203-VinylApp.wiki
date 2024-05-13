@@ -36,6 +36,17 @@ Dentro del package recursos se encontraban diferentes archivos dimens.xml que no
 ![Captura de pantalla 2024-05-12 a la(s) 6 51 31 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/0019168c-8b30-4b2d-a185-f96b98178ee7)
 
 
+Dentro del procesamiento de los datos recibidos desde el servidor tambien se decidio hacer modificaciones de tal manera que se lograra optimizar el codigo: 
+
+Codigo original: 
+
+![Captura de pantalla 2024-05-12 a la(s) 7 07 59 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/4bc45f0e-96e2-4c19-b7d0-bd2d719b8e14)
+
+* Se  cambio el registro de errores en el método onFailure() a un nivel de registro más alto (Log.e() ) para que los errores sean más notables y fáciles de identificar en los registros.
+* Uso de elvis operator (?:): se uso el elvis operator para proporcionar un valor predeterminado en caso de que response.body() sea nulo.
+
+![Captura de pantalla 2024-05-12 a la(s) 7 12 21 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/f53ccd1c-433f-4c1e-b4e1-ea525f87bd3d)
+
 
 
 > Para ver la lista completa de micro opitmizaciones, consulte la rama 'micro-opts'
