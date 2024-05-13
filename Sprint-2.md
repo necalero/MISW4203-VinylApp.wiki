@@ -74,3 +74,11 @@ Luego se procede a cambiar los ViewModels, que es donde se hace la obtención de
 De esta forma se realiza una buena práctica aprovechando el uso de memoria para que sea más rápido el cargue de los diferentes ítems.
 
 ## Reflexión Estimación Sprint 1
+
+Durante el proceso de planificación del proyecto, realizamos una estimación para el sprint 1 en base a la información y los recursos disponibles en ese momento. Decidimos abordar dos historias de usuario en ese sprint, lo que nos permitió concentrarnos en desarrollar y perfeccionar un conjunto inicial de funcionalidades de nuestra aplicación.
+
+Al finalizar el sprint 1, observamos que logramos completar satisfactoriamente las historias de usuario planificadas dentro del tiempo estimado. Esto nos proporcionó una base sólida para avanzar al sprint 2 con una comprensión más clara de nuestros procesos de trabajo y de los desafíos específicos del proyecto.
+
+Al revisar retrospectivamente nuestra estimación para el sprint 1, consideramos que fue adecuada y beneficiosa para el progreso general del proyecto. Nos permitió establecer una base sólida para el desarrollo futuro, lo que ha facilitado la implementación de tres historias de usuario en el sprint 2. Esta experiencia valida nuestra capacidad para estimar eficazmente las tareas del proyecto y nos proporciona confianza para abordar futuros sprints con un enfoque similar.
+
+En resumen, la estimación realizada para el sprint 1 fue fundamental para iniciar nuestro proyecto con el pie derecho y nos ha permitido avanzar de manera constante y eficiente en el desarrollo de nuestra aplicación.
