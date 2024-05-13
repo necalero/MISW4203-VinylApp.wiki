@@ -47,6 +47,16 @@ Codigo original:
 
 ![Captura de pantalla 2024-05-12 a la(s) 7 12 21 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/f53ccd1c-433f-4c1e-b4e1-ea525f87bd3d)
 
+Se uso "also" para realizar operaciones adicionales en la lista de álbumes: En lugar de asignar la lista de álbumes directamente y luego realizar operaciones adicionales, se uso la función also para realizar estas operaciones mientras mantienes la fluidez del código.
+
+Codigo original: 
+![Captura de pantalla 2024-05-12 a la(s) 3 55 58 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/314f2f74-4255-4e40-b884-0d16e7524c44)
+
+Optimizado: 
+![Captura de pantalla 2024-05-12 a la(s) 7 16 04 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/28198e37-0f4b-4f6e-8133-345d299f913b)
+
+
+
 
 
 > Para ver la lista completa de micro opitmizaciones, consulte la rama 'micro-opts'
