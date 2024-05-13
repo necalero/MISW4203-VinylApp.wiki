@@ -91,13 +91,13 @@ El perfilamiento de una aplicación en Android Studio es una práctica important
 
 * El perfilamiento permite identificar cómo se están utilizando los recursos del dispositivo, como la memoria y la CPU, para que puedan ser utilizados de manera más eficiente. Esto puede ayudar a reducir el consumo de batería y mejorar la estabilidad general de la aplicación.
 
-## Uso de memoria 
+### Uso de memoria 
 
 Un uso de memoria de 48 MB puede considerarse razonable dependiendo del tipo de aplicación y el contexto en el que se está ejecutando. Es importante monitorear el uso de memoria para asegurarse de que la aplicación no esté causando problemas de rendimiento debido a fugas de memoria o asignaciones excesivas de memoria.
 
 <img width="1257" alt="Captura de pantalla 2024-05-12 a la(s) 7 43 32 p m" src="https://github.com/necalero/MISW4203-VinylApp/assets/94814368/7f0fd95a-b900-4e43-8767-bc36433711f2">
 
-## Uso de CPU 
+### Uso de CPU 
 <img width="1240" alt="Captura de pantalla 2024-05-12 a la(s) 7 42 57 p m" src="https://github.com/necalero/MISW4203-VinylApp/assets/94814368/b91ebf38-6f28-4555-b2b6-479c804d3683">
 
 El mayor consumo de CPU se dio durante el building de la aplicación, el consumo maximo fue del 45% de la CPU, lo cual puede significar que se pueden buscar opciones de mejoras durante esta etapa, para optimizar el proceso de construcción para reducir el uso de CPU y mejorar la eficiencia del desarrollo. 
