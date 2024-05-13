@@ -72,3 +72,5 @@ Luego se procede a cambiar los ViewModels, que es donde se hace la obtención de
 ![Captura de pantalla 2024-05-12 a la(s) 17 41 41](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/4adc67d8-7a91-49f7-a6bd-c8a33d0bf787)
 
 De esta forma se realiza una buena práctica aprovechando el uso de memoria para que sea más rápido el cargue de los diferentes ítems.
+
+## Reflexión Estimación Sprint 1
