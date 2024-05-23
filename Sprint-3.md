@@ -3,7 +3,7 @@ Para ver la reunión de la semana 7 haz [click aquí](https://youtu.be/pE_sCOAF4
 
 # Accesibilidad
 
-## Analisis utilizando Aplicación Externa
+## Analisis utilizando Accesibility Scanner
 
 Para realizar el primer analisis de accesibilidad se utiliza la aplicación _Prueba de Accesibilidad_ de Google. Al ejecutar una grabación sobre todos los flujos posibles de la aplicación, se obtiene el siguiente analisis:
 
