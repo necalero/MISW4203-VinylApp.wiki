@@ -54,3 +54,7 @@ Al utilizar la herramienta TalkBack, se hacen los siguientes hallazgos:
 
 
 ## Analisis utilizando un analizador estático 
+Al utilizar el analizador estático de código para encontrar los puntos de mejora para accesibilidad, se halla que todos los puntos de mejora están relacionados a imagenes sin _ContentDescription_:
+
+![image](https://github.com/necalero/MISW4203-VinylApp/assets/53950535/ac0400bb-eb8a-40c8-8985-9443f3b8da0a)
+
