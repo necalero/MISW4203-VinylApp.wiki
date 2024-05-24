@@ -58,3 +58,7 @@ Al utilizar el analizador estático de código para encontrar los puntos de mejo
 
 ![image](https://github.com/necalero/MISW4203-VinylApp/assets/53950535/ac0400bb-eb8a-40c8-8985-9443f3b8da0a)
 
+
+
+# Pruebas de reconocimiento (Monkey)
+
