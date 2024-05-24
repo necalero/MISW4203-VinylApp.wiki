@@ -60,7 +60,11 @@ Al utilizar el analizador estático de código para encontrar los puntos de mejo
 
 
 
-# Pruebas de reconocimiento (Monkey)
+# Estrategia de pruebas
+
+## Pruebas de reconocimiento (Monkey)
+
+Primero se hicieron los Monkey test poniendo en el flag -v el valor de 100 y el resultado es el que se ve a continuación:
 
 ```
 adb shell monkey -p com.vinyl.app -v 100
@@ -111,5 +115,297 @@ Events injected: 100
 :Sending rotation degree=0, persist=false
 :Dropped: keys=0 pointers=0 trackballs=0 flips=0 rotations=0
 ## Network stats: elapsed time=8543ms (0ms mobile, 0ms wifi, 8543ms not connected)
+// Monkey finished
+```
+
+Se vio con esto que los movimiento eran muy pocos, por lo que se puso luego -v 1000. De la siguiente manera:
+
+```
+adb shell monkey -p com.vinyl.app -v 1000
+  bash arg: -p
+  bash arg: com.vinyl.app
+  bash arg: -v
+  bash arg: 1000
+args: [-p, com.vinyl.app, -v, 1000]
+ arg: "-p"
+ arg: "com.vinyl.app"
+ arg: "-v"
+ arg: "1000"
+data="com.vinyl.app"
+:Monkey: seed=1716718989109 count=1000
+:AllowPackage: com.vinyl.app
+:IncludeCategory: android.intent.category.LAUNCHER
+:IncludeCategory: android.intent.category.MONKEY
+// Event percentages:
+//   0: 15.0%
+//   1: 10.0%
+//   2: 2.0%
+//   3: 15.0%
+//   4: -0.0%
+//   5: -0.0%
+//   6: 25.0%
+//   7: 15.0%
+//   8: 2.0%
+//   9: 2.0%
+//   10: 1.0%
+//   11: 13.0%
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.vinyl.app/.activities.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.vinyl.app/.activities.MainActivity } in package com.vinyl.app
+:Sending Touch (ACTION_DOWN): 0:(124.0,784.0)
+:Sending Touch (ACTION_UP): 0:(35.648438,763.98926)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,-1.0)
+:Sending Touch (ACTION_DOWN): 0:(367.0,882.0)
+:Sending Touch (ACTION_UP): 0:(363.09668,887.03125)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,2.0)
+:Sending Touch (ACTION_DOWN): 0:(184.0,995.0)
+:Sending Touch (ACTION_UP): 0:(191.61328,1022.041)
+:Sending Touch (ACTION_DOWN): 0:(891.0,2007.0)
+:Sending Touch (ACTION_UP): 0:(887.4717,2000.7344)
+:Sending Touch (ACTION_DOWN): 0:(640.0,266.0)
+:Sending Touch (ACTION_UP): 0:(641.2363,271.0879)
+:Sending Touch (ACTION_DOWN): 0:(629.0,2058.0)
+:Sending Touch (ACTION_UP): 0:(644.5498,2082.997)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,-4.0)
+    // Rejecting start of Intent { cmp=com.google.android.apps.nexuslauncher/com.android.launcher3.proxy.ProxyActivityStarter } in package com.google.android.apps.nexuslauncher
+:Sending Touch (ACTION_DOWN): 0:(536.0,721.0)
+:Sending Touch (ACTION_UP): 0:(537.9453,731.0801)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,-1.0)
+    //[calendar_time:2024-05-23 20:40:11.145  system_uptime:1924523]
+    // Sending event #100
+:Sending Touch (ACTION_DOWN): 0:(731.0,685.0)
+:Sending Touch (ACTION_UP): 0:(725.00586,678.00195)
+:Sending Touch (ACTION_DOWN): 0:(622.0,1676.0)
+:Sending Touch (ACTION_UP): 0:(658.19727,1617.3975)
+:Sending Touch (ACTION_DOWN): 0:(645.0,1480.0)
+:Sending Touch (ACTION_UP): 0:(657.501,1476.5967)
+:Sending Touch (ACTION_DOWN): 0:(645.0,1472.0)
+:Sending Touch (ACTION_UP): 0:(678.14844,1494.835)
+:Sending Touch (ACTION_DOWN): 0:(24.0,1155.0)
+:Sending Touch (ACTION_UP): 0:(4.5283203,1150.1943)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.vinyl.app/.activities.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.vinyl.app/.activities.MainActivity } in package com.vinyl.app
+:Sending Touch (ACTION_DOWN): 0:(907.0,351.0)
+:Sending Touch (ACTION_UP): 0:(904.8008,343.46387)
+:Sending Touch (ACTION_DOWN): 0:(902.0,1531.0)
+:Sending Touch (ACTION_UP): 0:(903.0537,1529.418)
+:Sending Touch (ACTION_DOWN): 0:(988.0,632.0)
+:Sending Touch (ACTION_UP): 0:(980.2461,632.501)
+:Sending Touch (ACTION_DOWN): 0:(292.0,1080.0)
+:Sending Touch (ACTION_UP): 0:(264.14844,1084.3828)
+    // Allowing start of Intent { cmp=com.vinyl.app/.activities.AlbumDetailActivity } in package com.vinyl.app
+:Sending Trackball (ACTION_MOVE): 0:(2.0,-3.0)
+:Sending Touch (ACTION_DOWN): 0:(756.0,548.0)
+:Sending Touch (ACTION_UP): 0:(770.4346,541.69727)
+:Sending Touch (ACTION_DOWN): 0:(831.0,1917.0)
+:Sending Touch (ACTION_UP): 0:(825.52734,1919.8018)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,2.0)
+:Sending Touch (ACTION_DOWN): 0:(1079.0,1907.0)
+:Sending Touch (ACTION_UP): 0:(1063.8193,1936.9727)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,4.0)
+    //[calendar_time:2024-05-23 20:40:16.951  system_uptime:1930246]
+    // Sending event #200
+:Sending Touch (ACTION_DOWN): 0:(766.0,618.0)
+:Sending Touch (ACTION_UP): 0:(770.95215,617.5537)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.vinyl.app/.activities.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.vinyl.app/.activities.MainActivity } in package com.vinyl.app
+    // Rejecting start of Intent { act=android.intent.action.CALL_BUTTON cmp=com.google.android.dialer/com.android.dialer.main.impl.MainActivity } in package com.google.android.dialer
+:Sending Touch (ACTION_DOWN): 0:(71.0,2051.0)
+:Sending Touch (ACTION_UP): 0:(56.591797,2044.0938)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(416.0,873.0)
+:Sending Touch (ACTION_UP): 0:(420.07617,860.0713)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(668.0,1215.0)
+:Sending Touch (ACTION_UP): 0:(738.43945,1229.3955)
+:Sending Touch (ACTION_DOWN): 0:(1007.0,1895.0)
+:Sending Touch (ACTION_UP): 0:(1005.74805,1902.9756)
+:Sending Touch (ACTION_DOWN): 0:(615.0,1786.0)
+:Sending Touch (ACTION_UP): 0:(602.958,1783.1992)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,-4.0)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(284.0,1203.0)
+:Sending Touch (ACTION_UP): 0:(280.93555,1203.3945)
+:Sending Touch (ACTION_DOWN): 0:(683.0,580.0)
+:Sending Touch (ACTION_UP): 0:(681.6963,562.6924)
+    //[calendar_time:2024-05-23 20:40:17.316  system_uptime:1930611]
+    // Sending event #300
+    //[calendar_time:2024-05-23 20:40:17.316  system_uptime:1930611]
+    // Sending event #300
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,-3.0)
+:Sending Touch (ACTION_DOWN): 0:(982.0,1367.0)
+:Sending Touch (ACTION_UP): 0:(992.94727,1353.4082)
+:Sending Touch (ACTION_DOWN): 0:(1031.0,197.0)
+:Sending Touch (ACTION_UP): 0:(1032.4043,186.03613)
+:Sending Touch (ACTION_DOWN): 0:(1038.0,1050.0)
+:Sending Touch (ACTION_UP): 0:(1044.2246,1044.5186)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.vinyl.app/.activities.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.vinyl.app/.activities.MainActivity } in package com.vinyl.app
+:Sending Touch (ACTION_DOWN): 0:(524.0,971.0)
+:Sending Touch (ACTION_UP): 0:(533.6074,975.9785)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,-1.0)
+:Sending Touch (ACTION_DOWN): 0:(661.0,1923.0)
+:Sending Touch (ACTION_UP): 0:(660.88184,1929.1787)
+:Sending Touch (ACTION_DOWN): 0:(1003.0,193.0)
+:Sending Touch (ACTION_UP): 0:(1040.7773,143.25)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,-1.0)
+:Sending Touch (ACTION_DOWN): 0:(650.0,177.0)
+:Sending Touch (ACTION_UP): 0:(661.9873,181.01367)
+:Sending Touch (ACTION_DOWN): 0:(854.0,369.0)
+:Sending Touch (ACTION_UP): 0:(840.1992,359.24902)
+:Sending Touch (ACTION_DOWN): 0:(515.0,2110.0)
+:Sending Touch (ACTION_UP): 0:(507.5088,2100.332)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,-4.0)
+    //[calendar_time:2024-05-23 20:40:17.757  system_uptime:1931052]
+    // Sending event #400
+:Sending Touch (ACTION_DOWN): 0:(460.0,1507.0)
+:Sending Touch (ACTION_UP): 0:(452.88184,1526.5576)
+:Sending Touch (ACTION_DOWN): 0:(994.0,1572.0)
+:Sending Touch (ACTION_UP): 0:(989.60156,1567.0332)
+:Sending Touch (ACTION_DOWN): 0:(294.0,1386.0)
+:Sending Touch (ACTION_UP): 0:(227.60156,1365.9873)
+:Sending Touch (ACTION_DOWN): 0:(532.0,1422.0)
+:Sending Touch (ACTION_UP): 0:(524.71875,1345.5293)
+:Sending Touch (ACTION_DOWN): 0:(441.0,718.0)
+:Sending Touch (ACTION_UP): 0:(434.93164,681.63574)
+:Sending Touch (ACTION_DOWN): 0:(855.0,1900.0)
+:Sending Touch (ACTION_UP): 0:(870.92285,1899.8398)
+:Sending Touch (ACTION_DOWN): 0:(104.0,1944.0)
+:Sending Touch (ACTION_UP): 0:(55.25,1820.2979)
+:Sending Touch (ACTION_DOWN): 0:(196.0,1451.0)
+:Sending Touch (ACTION_UP): 0:(198.2373,1458.3164)
+:Sending Touch (ACTION_DOWN): 0:(814.0,387.0)
+:Sending Touch (ACTION_UP): 0:(822.0176,388.3662)
+:Sending Touch (ACTION_DOWN): 0:(263.0,2119.0)
+:Sending Touch (ACTION_UP): 0:(253.15137,2122.0625)
+:Sending Touch (ACTION_DOWN): 0:(487.0,701.0)
+:Sending Touch (ACTION_UP): 0:(551.48145,744.8506)
+:Sending Touch (ACTION_DOWN): 0:(621.0,94.0)
+:Sending Touch (ACTION_UP): 0:(634.8428,90.228516)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,4.0)
+    //[calendar_time:2024-05-23 20:40:17.856  system_uptime:1931151]
+    // Sending event #500
+    //[calendar_time:2024-05-23 20:40:17.856  system_uptime:1931151]
+    // Sending event #500
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity } in package com.google.android.apps.nexuslauncher
+:Sending Trackball (ACTION_MOVE): 0:(0.0,1.0)
+    // Injection Failed
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(318.0,1752.0)
+:Sending Touch (ACTION_UP): 0:(305.71094,1751.3691)
+:Sending Touch (ACTION_DOWN): 0:(681.0,135.0)
+:Sending Touch (ACTION_UP): 0:(673.4961,146.61914)
+:Sending Touch (ACTION_DOWN): 0:(338.0,1679.0)
+:Sending Touch (ACTION_UP): 0:(326.19238,1670.3564)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,1.0)
+    // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.google.android.apps.messaging/.ui.ConversationListActivity } in package com.google.android.apps.messaging
+:Sending Touch (ACTION_DOWN): 0:(794.0,838.0)
+:Sending Touch (ACTION_UP): 0:(810.8076,839.1006)
+:Sending Touch (ACTION_DOWN): 0:(454.0,63.0)
+:Sending Touch (ACTION_UP): 0:(539.4619,126.92578)
+:Sending Touch (ACTION_DOWN): 0:(1074.0,1887.0)
+:Sending Touch (ACTION_UP): 0:(1068.1191,1877.9688)
+:Sending Touch (ACTION_DOWN): 0:(879.0,1620.0)
+:Sending Touch (ACTION_UP): 0:(878.75195,1600.0264)
+:Sending Touch (ACTION_DOWN): 0:(74.0,59.0)
+:Sending Touch (ACTION_UP): 0:(59.868164,57.145508)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,3.0)
+    //[calendar_time:2024-05-23 20:40:20.869  system_uptime:1934192]
+    // Sending event #600
+:Sending Touch (ACTION_DOWN): 0:(816.0,265.0)
+:Sending Touch (ACTION_UP): 0:(811.93945,279.9414)
+:Sending Touch (ACTION_DOWN): 0:(425.0,1699.0)
+:Sending Touch (ACTION_UP): 0:(458.32324,1667.0068)
+:Sending Touch (ACTION_DOWN): 0:(482.0,1216.0)
+:Sending Touch (ACTION_UP): 0:(496.47656,1222.8047)
+    // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.google.android.googlequicksearchbox/.SearchActivity } in package com.google.android.googlequicksearchbox
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,3.0)
+:Sending Touch (ACTION_DOWN): 0:(693.0,174.0)
+:Sending Touch (ACTION_UP): 0:(690.79297,178.41016)
+:Sending Touch (ACTION_DOWN): 0:(113.0,979.0)
+:Sending Touch (ACTION_UP): 0:(129.72754,977.77344)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-3.0)
+:Sending Touch (ACTION_DOWN): 0:(935.0,925.0)
+:Sending Touch (ACTION_UP): 0:(944.8428,922.8096)
+    // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.google.android.apps.messaging/.ui.ConversationListActivity } in package com.google.android.apps.messaging
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,0.0)
+    // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.google.android.apps.messaging/.ui.ConversationListActivity } in package com.google.android.apps.messaging
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.vinyl.app/.activities.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.vinyl.app/.activities.MainActivity } in package com.vinyl.app
+:Sending Touch (ACTION_DOWN): 0:(821.0,1742.0)
+:Sending Touch (ACTION_UP): 0:(837.7451,1760.1084)
+:Sending Touch (ACTION_DOWN): 0:(1050.0,505.0)
+:Sending Touch (ACTION_UP): 0:(1033.9541,499.71973)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,1.0)
+    //[calendar_time:2024-05-23 20:40:25.033  system_uptime:1938328]
+    // Sending event #700
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,-4.0)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,-4.0)
+:Sending Touch (ACTION_DOWN): 0:(880.0,1116.0)
+:Sending Touch (ACTION_UP): 0:(881.9053,1115.8154)
+:Sending Touch (ACTION_DOWN): 0:(903.0,1487.0)
+:Sending Touch (ACTION_UP): 0:(904.2783,1491.9199)
+:Sending Touch (ACTION_DOWN): 0:(1001.0,1139.0)
+:Sending Touch (ACTION_UP): 0:(999.2051,1139.7256)
+:Sending Touch (ACTION_DOWN): 0:(553.0,85.0)
+:Sending Touch (ACTION_UP): 0:(448.4287,15.774414)
+:Sending Touch (ACTION_DOWN): 0:(459.0,204.0)
+:Sending Touch (ACTION_UP): 0:(455.5664,193.67773)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,-5.0)
+:Sending Touch (ACTION_DOWN): 0:(362.0,729.0)
+:Sending Touch (ACTION_UP): 0:(376.13184,687.81445)
+:Sending Touch (ACTION_DOWN): 0:(355.0,640.0)
+:Sending Touch (ACTION_UP): 0:(350.71875,630.58496)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,-2.0)
+    //[calendar_time:2024-05-23 20:40:25.442  system_uptime:1938738]
+    // Sending event #800
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(734.0,1675.0)
+:Sending Touch (ACTION_UP): 0:(744.2529,1711.0684)
+:Sending Touch (ACTION_DOWN): 0:(461.0,1996.0)
+:Sending Touch (ACTION_UP): 0:(460.21875,1992.3291)
+:Sending Touch (ACTION_DOWN): 0:(369.0,1363.0)
+:Sending Touch (ACTION_UP): 0:(342.10645,1424.1631)
+:Sending Touch (ACTION_DOWN): 0:(789.0,285.0)
+:Sending Touch (ACTION_UP): 0:(783.22754,300.81934)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.vinyl.app/.activities.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.vinyl.app/.activities.MainActivity } in package com.vinyl.app
+:Sending Touch (ACTION_DOWN): 0:(169.0,1985.0)
+:Sending Touch (ACTION_UP): 0:(156.01465,1984.3594)
+:Sending Touch (ACTION_DOWN): 0:(910.0,746.0)
+:Sending Touch (ACTION_UP): 0:(913.91797,671.9502)
+:Sending Touch (ACTION_DOWN): 0:(514.0,1496.0)
+:Sending Touch (ACTION_UP): 0:(493.36328,1512.04)
+:Sending Touch (ACTION_DOWN): 0:(505.0,21.0)
+:Sending Touch (ACTION_UP): 0:(456.2461,77.262695)
+:Sending Touch (ACTION_DOWN): 0:(728.0,1801.0)
+:Sending Touch (ACTION_UP): 0:(727.8994,1803.2305)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(778.0,1931.0)
+:Sending Touch (ACTION_UP): 0:(800.09766,1968.9766)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,-3.0)
+    //[calendar_time:2024-05-23 20:40:25.812  system_uptime:1939107]
+    // Sending event #900
+:Sending Trackball (ACTION_MOVE): 0:(0.0,-3.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,0.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(728.0,495.0)
+:Sending Touch (ACTION_UP): 0:(707.0137,494.77734)
+:Sending Touch (ACTION_DOWN): 0:(25.0,564.0)
+:Sending Touch (ACTION_UP): 0:(30.882812,563.3076)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,-3.0)
+:Sending Touch (ACTION_DOWN): 0:(584.0,369.0)
+:Sending Touch (ACTION_UP): 0:(596.15137,359.78906)
+:Sending Touch (ACTION_DOWN): 0:(111.0,189.0)
+:Sending Touch (ACTION_UP): 0:(121.538086,203.6709)
+:Sending Touch (ACTION_DOWN): 0:(817.0,343.0)
+:Sending Touch (ACTION_UP): 0:(800.0762,309.2295)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,-5.0)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,-1.0)
+Events injected: 1000
+:Sending rotation degree=0, persist=false
+:Dropped: keys=0 pointers=1 trackballs=0 flips=0 rotations=0
+## Network stats: elapsed time=24299ms (0ms mobile, 0ms wifi, 24299ms not connected)
 // Monkey finished
 ```
