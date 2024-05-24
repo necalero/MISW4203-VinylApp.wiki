@@ -416,4 +416,42 @@ Se realizó primero la prueba de exploración sistemática antes de implementar 
 
 Se obtuvieron los siguientes resultados:
 
+### Archivo de registro
+
 [Archivo de registro](https://ff5911491c891a3e91236329ea6b8af99e1fff885beb695b2c68177-apidata.googleusercontent.com/download/storage/v1/b/test-lab-qp7wnffx0d55z-itt1v3mx393wc/o/web-build_20240523_wuu7%2Fredfin-30-en_US-portrait%2Flogcat?jk=ASOpP9g88XbVealinEf0DOAfq35I2eSkIZ39Lq9vXRoivdVN3DL4NSJ0nWyLU4wvGH_xl0ShN9UWqaAHM2FSyn7ndctsNgSs5S1_UqlqtBrojTOiTQdrGuBluOhP5whBg2iPUY6oVigU461oBtcUa_VSkLE0triCbBBKNkdlXmzEPCYGOITZ5mWQRBPOcbt2ZG6J1Tu18sgz_h4n4eshM2LB9bDYx97f-1aQxgQIM49829NXIt46OESsZq5JuTdxG7yYE9PP-S6PYmQDHZNiebZSWkhwrDJZV4Nrq3s6yNDogN8PtDvLLE86Jk5T5O7yYmR5NZHUlado7PBmBWLAVME4mIfcOCIRPhZmxCKYtSy5rst5j5_vpDaZfPwEOqGkXD_sZK-vcyLtXjszAorY_UX-Znfw_gIzd1_TuFeNP_PNMDiEr82bIF0z1TFlXP4EbcZajaQh0cPM6ni_AtoKVxD0lPbu5-eqdQFhGSEY-H2Ldd1OJCIJo3tt8WEwRK7nquhK6scU0mnT18L2j1Iaa_Nc0UsRUqFrHlVvv56PTb-6azbbxtzkeslvwkZarFhoVMxoVGOX3l905A5XDVNSxPF0wai1vObPN_07hUvZNVOShb-GJUdgPzPGTtdmWiUvfwdxUmXngTo1Mv3f6qAqV6Unp5CaBvBzaE0JDmJKYb6QcHIYEiP8vlxF8IhMBpCYWog5S3G0nZhOfJXI82B-Sa2wLaW1NRtg0ZpomVkY80Iba8w2Ki-wcV89Y-Pmyy-Jdn_WIo4JvZyL7tg9gmP4IO5zaqO2IcC37L8I41kcTS8LrYYhsiROuljbukYB853e2GaQ1ydeocZrrotqH-SnzqDMak8__14Kw7P-Q9grh6Bl5HaGJBBpk3vnYaABgFn64KESjZcifYGRKQPWr6moTbsPgyXKh56RVL4XHFmYhtHhVgwtZw645KfBBEm3gs2qnKgtm3kLWbpFvilWRUXD38wNCvfUoLAea1Y0U0Os8EMjc7xp9b-BXZk7VAaRJDKXjcI_gPqOLMuoTxYQGdz_7cVG-VemgB3KepgzrSB0tz_dRR5VJYejsrv3KBUNu1S7JoPS2wN1FL0DIpKwRodC8sSXvjUhTAKsNft8U5ZHR69Ig_JYthpkhHV0tIC443UF4B_0kz-olvVBIFMc3b1GCuk5gRLiSY68L2EbFjmE-w3mPFfWQxpJhwsobETd8baak9Cn7UPDf4WBN-RoCA&isca=1)
+
+### ROBO
+
+![web-build_20240523_wuu7-redfin-30-en_US-portrait-artifacts-output-sitemap](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/94a1d1aa-1f79-49d7-8031-d5e60378d1d0)
+
+![Captura de pantalla 2024-05-23 a la(s) 21 39 20](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/f6ab6087-2701-431a-ac18-a5122fdda3c7)
+
+### Problemas de la prueba
+
+![Captura de pantalla 2024-05-23 a la(s) 21 39 48](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/1156fbe7-9797-437a-b8f2-7448f96c9a3d)
+
+### Capturas de pantalla
+
+![Captura de pantalla 2024-05-23 a la(s) 21 40 27](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/2077881e-d86d-4147-a865-241d24454059)
+
+### Video
+
+https://github.com/necalero/MISW4203-VinylApp/assets/142345624/54b81f19-5909-41e5-a03d-685ce0ee28a6
+
+### Rendimiento
+
+![Captura de pantalla 2024-05-23 a la(s) 21 42 08](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/bb1b5e22-8c00-43dd-8151-a964ae6bfc89)
+
+![Captura de pantalla 2024-05-23 a la(s) 21 43 21](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/8521d252-2b49-4fac-a51f-698e664a1b93)
+
+### Accesibilidad
+
+![Captura de pantalla 2024-05-23 a la(s) 21 44 00](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/d627e47e-ff6e-4eca-a2a8-096580087269)
+
+![Captura de pantalla 2024-05-23 a la(s) 21 44 55](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/268eae5d-d195-4994-a8b3-9423ab179196)
+
+![Captura de pantalla 2024-05-23 a la(s) 21 45 29](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/60841a3a-4496-4e2c-a1e5-83eed643f810)
+
+![Captura de pantalla 2024-05-23 a la(s) 21 45 48](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/6a33a037-9608-4086-aa89-62b989568972)
+
+![Captura de pantalla 2024-05-23 a la(s) 21 46 01](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/0c3a4fbd-ff86-494c-81a8-9665a779bdb6)
