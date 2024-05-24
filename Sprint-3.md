@@ -410,7 +410,7 @@ Events injected: 1000
 // Monkey finished
 ```
 
-## Prueba de exploración sistemática
+## Prueba de exploración sistemática al principio del sprint
 
 Se realizó primero la prueba de exploración sistemática antes de implementar las HU del sprint 3.
 
@@ -455,3 +455,6 @@ https://github.com/necalero/MISW4203-VinylApp/assets/142345624/54b81f19-5909-41e
 ![Captura de pantalla 2024-05-23 a la(s) 21 45 48](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/6a33a037-9608-4086-aa89-62b989568972)
 
 ![Captura de pantalla 2024-05-23 a la(s) 21 46 01](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/0c3a4fbd-ff86-494c-81a8-9665a779bdb6)
+
+
+## Prueba de exploración sistemática al final del sprint (con todas las HU)
