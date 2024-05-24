@@ -62,3 +62,54 @@ Al utilizar el analizador estático de código para encontrar los puntos de mejo
 
 # Pruebas de reconocimiento (Monkey)
 
+```
+adb shell monkey -p com.vinyl.app -v 100
+  bash arg: -p
+  bash arg: com.vinyl.app
+  bash arg: -v
+  bash arg: 100
+args: [-p, com.vinyl.app, -v, 100]
+ arg: "-p"
+ arg: "com.vinyl.app"
+ arg: "-v"
+ arg: "100"
+data="com.vinyl.app"
+:Monkey: seed=1716575702765 count=100
+:AllowPackage: com.vinyl.app
+:IncludeCategory: android.intent.category.LAUNCHER
+:IncludeCategory: android.intent.category.MONKEY
+// Event percentages:
+//   0: 15.0%
+//   1: 10.0%
+//   2: 2.0%
+//   3: 15.0%
+//   4: -0.0%
+//   5: -0.0%
+//   6: 25.0%
+//   7: 15.0%
+//   8: 2.0%
+//   9: 2.0%
+//   10: 1.0%
+//   11: 13.0%
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.vinyl.app/.activities.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.vinyl.app/.activities.MainActivity } in package com.vinyl.app
+:Sending Trackball (ACTION_MOVE): 0:(0.0,4.0)
+:Sending Touch (ACTION_DOWN): 0:(637.0,23.0)
+:Sending Touch (ACTION_UP): 0:(617.1328,19.362305)
+    // Allowing start of Intent { cmp=com.vinyl.app/.activities.MusicianListActivity } in package com.vinyl.app
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,-4.0)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-1.0)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(168.0,579.0)
+:Sending Touch (ACTION_UP): 0:(142.9707,567.4824)
+:Sending Touch (ACTION_DOWN): 0:(182.0,334.0)
+:Sending Touch (ACTION_UP): 0:(178.89941,329.85352)
+    // Allowing start of Intent { cmp=com.vinyl.app/.activities.MusicianDetailActivity } in package com.vinyl.app
+:Sending Trackball (ACTION_MOVE): 0:(0.0,-3.0)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,3.0)
+Events injected: 100
+:Sending rotation degree=0, persist=false
+:Dropped: keys=0 pointers=0 trackballs=0 flips=0 rotations=0
+## Network stats: elapsed time=8543ms (0ms mobile, 0ms wifi, 8543ms not connected)
+// Monkey finished
+```
