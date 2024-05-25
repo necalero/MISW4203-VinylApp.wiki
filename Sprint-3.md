@@ -505,3 +505,83 @@ https://github.com/necalero/MISW4203-VinylApp/assets/142345624/54b81f19-5909-41e
 
 
 ## Prueba de exploración sistemática al final del sprint (con todas las HU)
+
+---
+
+# Micro-optimizaciones
+Luego de ejecutar la herramienta de inspección de código de Android Studio, se encuentran las siguientes oportunidades de optimización:
+
+![Captura de pantalla 2024-05-25 a la(s) 6 10 51 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/b3a4a73f-4d86-478e-85b0-b3e2a21fc2a5)
+
+
+Se procede a eliminar los recursos que no están siendo utilizados, así como remover anidaciones innecesarias, esto debido a que pueden consumir recursos del dispositivo y hacer que el performance de la aplicación no sea el esperado
+
+
+Especificamente para la entrega presente se encontraron que habian 6 warning por codigo que no se estaba utilizando, por lo cual se procedio a modificar inicialmente:  
+
+ic_dashboar.xml :  
+![Captura de pantalla 2024-05-25 a la(s) 6 12 16 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/d2df1985-7a7b-4efb-91b9-9120fc52d0b2)
+
+* El cual era un icono que inicialmente iba a ser usado en el MainActivity, pero a causa de cambios de la interfaz necesarios, fue eliminado y no se estaba utilizando el recurso. 
+
+ic_notifications.xml: 
+
+![Captura de pantalla 2024-05-25 a la(s) 6 12 31 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/a54aff2b-a6ad-46cc-b15e-635f84dd1eef)
+
+Strings.xml: 
+![Captura de pantalla 2024-05-25 a la(s) 6 14 13 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/1cd11056-1197-464d-94b0-4bf527fd72a7)
+
+![Captura de pantalla 2024-05-25 a la(s) 6 15 51 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/4da1465c-4246-4f44-bd4e-6115b8d8823d)
+
+
+* Se eliminaron los strings que a lo largo del codigo no se utilizaban. 
+
+En especifico también se hicieron las siguientes modificaciones:
+
+- Se remueve una declaración redundante en el fragmento de lista de coleccionistas:
+![image](https://github.com/necalero/MISW4203-VinylApp/assets/53950535/25966911-39b9-4d1b-b6ba-a68976501c8a)
+
+- Se remueve una declaración redundante en el fragmento de lista de músicos:
+![image](https://github.com/necalero/MISW4203-VinylApp/assets/53950535/9da8c4f1-8dd7-4e95-b169-00e6be2f1fb6)
+
+- Se remueve anidación innecesaria en el fragmento que representa el item de coleccionistas:
+![image](https://github.com/necalero/MISW4203-VinylApp/assets/53950535/3dcb95ae-b778-453d-b3ac-ca42f1e1aad0)
+
+
+- Se remueve el recurso no utilizado 'R.layout.content_main'
+![image](https://github.com/necalero/MISW4203-VinylApp/assets/53950535/b4a2ead9-f4ec-4a13-9f51-b7d71d051747)
+
+- Se remueve el menu no utilizado 'R.menu.menu_main'
+![image](https://github.com/necalero/MISW4203-VinylApp/assets/53950535/9504d776-625d-4cf7-b78f-8fd0b5937d87)
+
+Tras haber realizado modificaciones dentro del codigo nuevamente se procede a inspeccionar el codigo con Lint y se obtienen los siguientes resultados:  
+
+![Captura de pantalla 2024-05-12 a la(s) 6 51 25 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/59cec07b-673f-45af-890b-c062fb97c48b)
+
+Dentro del package recursos se encontraban diferentes archivos dimens.xml que no estaban siendo utilizados dentro del codigo y que causaban que la construccion de la aplicación fuera más lenta. 
+* Los recursos fueron eliminados del paquete: 
+![Captura de pantalla 2024-05-12 a la(s) 6 51 31 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/0019168c-8b30-4b2d-a185-f96b98178ee7)
+
+
+Dentro del procesamiento de los datos recibidos desde el servidor tambien se decidio hacer modificaciones de tal manera que se lograra optimizar el codigo: 
+
+Codigo original: 
+
+![Captura de pantalla 2024-05-12 a la(s) 7 07 59 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/4bc45f0e-96e2-4c19-b7d0-bd2d719b8e14)
+
+* Se  cambio el registro de errores en el método onFailure() a un nivel de registro más alto (Log.e() ) para que los errores sean más notables y fáciles de identificar en los registros.
+* Uso de elvis operator (?:): se uso el elvis operator para proporcionar un valor predeterminado en caso de que response.body() sea nulo.
+
+![Captura de pantalla 2024-05-12 a la(s) 7 12 21 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/f53ccd1c-433f-4c1e-b4e1-ea525f87bd3d)
+
+Se uso "also" para realizar operaciones adicionales en la lista de álbumes: En lugar de asignar la lista de álbumes directamente y luego realizar operaciones adicionales, se uso la función also para realizar estas operaciones mientras mantienes la fluidez del código.
+
+Codigo original: 
+![Captura de pantalla 2024-05-12 a la(s) 3 55 58 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/314f2f74-4255-4e40-b884-0d16e7524c44)
+
+Optimizado: 
+![Captura de pantalla 2024-05-12 a la(s) 7 16 04 p m](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/28198e37-0f4b-4f6e-8133-345d299f913b)
+
+
+
+
