@@ -10,11 +10,13 @@ Puedes encontrar fácilmente las distintas secciónes del proyecto en la barra d
 ### Backlog
 Puedes encontrar el backlog del proyecto haciendo [click aquí](https://github.com/users/necalero/projects/1/views/1).
 
-### Reunión Semana 1
-Para ver la reunión de la semana 1 haz [click aquí](https://youtu.be/PNuij5faN2M)
 
-### Reunión Semana 2
-Para ver la reunión de la semana 2 haz [click aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/ds_foreroa_uniandes_edu_co/EYGKAu9bPi9LlsXJhL9AUMEBF3DK5FED-UaPfTmhxCqWsw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=B3WHcy)
+### Reunión Semana 7
+Para ver la reunión de la semana 7 haz [click aquí](https://youtu.be/SYw4E82csF4)
+
+### Reunión Semana 8
+Para ver la reunión de la semana 8 haz [click aquí](https://youtu.be/PNuij5faN2M)
+
 
 ### Estrategia de pruebas
 [Click](https://uniandes-my.sharepoint.com/:w:/g/personal/ne_calero_uniandes_edu_co/ESDuKFGrZxhMuCmuLGrS2vsB-5MKqUPOPKiG-GxffX3dqg?e=r2yCfl) para ver la estrategia de pruebas
