@@ -58,6 +58,15 @@ Al utilizar el analizador estático de código para encontrar los puntos de mejo
 
 ![image](https://github.com/necalero/MISW4203-VinylApp/assets/53950535/ac0400bb-eb8a-40c8-8985-9443f3b8da0a)
 
+Al observar uno de los puntos de mejora detalladamente, se ve que no hay el atributo _ContentDescription_:
+![image](https://github.com/necalero/MISW4203-VinylApp/assets/53950535/3faff8ae-c870-44fd-b839-f757bde5bb76)
+
+
+Esto sucede en todos los puntos de mejora encontrados.
+
+## Conclusiones de accesibilidad
+Se trabajarán todos los puntos de mejora encontrados sobre la rama _accesibility_.
+
 
 
 # Estrategia de pruebas
