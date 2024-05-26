@@ -498,7 +498,10 @@ https://github.com/necalero/MISW4203-VinylApp/assets/142345624/54b81f19-5909-41e
 ![Captura de pantalla 2024-05-23 a la(s) 21 46 01](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/0c3a4fbd-ff86-494c-81a8-9665a779bdb6)
 
 
-## Prueba de exploración sistemática al final del sprint (con todas las HU)
+## Prueba E2E
+
+![Captura de pantalla 2024-05-25 a la(s) 23 16 43](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/e133dae6-b45f-45ba-ab26-f80f8fa8650d)
+
 
 ---
 
