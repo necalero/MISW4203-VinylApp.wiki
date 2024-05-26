@@ -15,7 +15,7 @@ Puedes encontrar el backlog del proyecto haciendo [click aquí](https://github.c
 Para ver la reunión de la semana 7 haz [click aquí](https://youtu.be/pE_sCOAF47U)
 
 ### Reunión Semana 8
-Para ver la reunión de la semana 8 haz [click aquí](https://youtu.be/PNuij5faN2M)
+Para ver la reunión de la semana 8 haz [click aquí](https://youtu.be/SYw4E82csF4)
 
 
 ### Estrategia de pruebas
