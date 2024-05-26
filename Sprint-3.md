@@ -23,7 +23,8 @@ Los diagramas actualizados se ven a continuación:
 ![class-diagram](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/c8f8d920-37d5-4493-b93e-d7268325d9b2)
 
 ### Diagrama de paquetes
-![diagrama drawio](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/c86142ff-b110-4537-b506-680767a70a60)
+
+![Diagramadepaquetes](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/3abd14d5-9457-4dd2-b731-7159f520feea)
 
 
 # Accesibilidad
