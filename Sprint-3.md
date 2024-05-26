@@ -112,6 +112,21 @@ Un uso de memoria de 48 MB puede considerarse razonable dependiendo del tipo de 
 
 El mayor consumo de CPU se dio durante el building de la aplicación, el consumo maximo fue del 45% de la CPU, lo cual puede significar que se pueden buscar opciones de mejoras durante esta etapa, para optimizar el proceso de construcción para reducir el uso de CPU y mejorar la eficiencia del desarrollo. 
 
+### Perfilamiento de la app despues de micro-optimizaciones
+
+Tras haber realizado las micro-optimizaciones al codigo, las cuales buscaban eliminar recursos que no estuvieran siendo usados dentro del codigo para poder mejorar el rendimiento de la aplicacion y optimizar el tiempo de construcción de la misma se obtuvieron los siguientes resultados de performance. 
+
+### Uso de CPU
+
+![CPU](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/58143fd3-0f95-45d3-aed0-55e99b558f53)
+
+* Con las micro optimizaciones la aplicaciones tiene un menor uso de CPU durante el proceso de construcción, anteriormente el consumo maximo fue del 45% de la CPU, tras las optimizaciones el consumo maximo fue de 27%
+
+### Uso de Memoria
+
+![Merory](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/63ddd3fd-1c5c-4bc1-8a5c-d6eeec0b5fea)
+
+* A pesar de haber realizado las micro-optimizaciones, el uso de memoria siguio muy consistente dentro de un rango de los 48 a los 65 MB
 
 
 # Estrategia de pruebas
