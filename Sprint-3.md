@@ -500,6 +500,8 @@ https://github.com/necalero/MISW4203-VinylApp/assets/142345624/54b81f19-5909-41e
 
 ## Prueba E2E
 
+Las pruebas E2E fueron exitosas como se ve a continuación:
+
 ![Captura de pantalla 2024-05-25 a la(s) 23 16 43](https://github.com/necalero/MISW4203-VinylApp/assets/142345624/e133dae6-b45f-45ba-ab26-f80f8fa8650d)
 
 
