@@ -457,11 +457,9 @@ Events injected: 1000
 // Monkey finished
 ```
 
-## Prueba de exploración sistemática al principio del sprint
+## Prueba de exploración sistemática
 
-Se realizó primero la prueba de exploración sistemática antes de implementar las HU del sprint 3.
-
-Se obtuvieron los siguientes resultados:
+Se realizó la prueba de exploración sistemática. Se obtuvieron los siguientes resultados:
 
 ### Archivo de registro
 
