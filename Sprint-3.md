@@ -24,7 +24,8 @@ Los diagramas actualizados se ven a continuación:
 
 ### Diagrama de paquetes
 
-![Diagramadepaquetes](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/3abd14d5-9457-4dd2-b731-7159f520feea)
+![diagramadepaquetes](https://github.com/necalero/MISW4203-VinylApp/assets/94814368/7d798594-0793-402b-b486-233a6406e9a9)
+
 
 
 # Accesibilidad
