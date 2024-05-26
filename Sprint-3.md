@@ -3,7 +3,7 @@
 [APK](https://drive.google.com/file/d/19GuTY7Lb40EOxJ5nJGShwxe2DtRpp4bL/view?usp=sharing)
 
 ### APK V3.0.1
-[APK](https://drive.google.com/file/d/1VTpoMWxJ3FUDHcESpDEKhgRgiw1ZHLUB/view?usp=drivesdk)
+[APK](https://drive.google.com/file/d/1t4qQkpUCftOmCz-BF2FX15RC2cGvmtVM/view?usp=sharing)
 
 ### Reunión Semana 7
 Para ver la reunión de la semana 7 haz [click aquí](https://youtu.be/pE_sCOAF47U)
